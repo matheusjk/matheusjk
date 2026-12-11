@@ -1,7 +1,7 @@
 ### Olá Mundo
 
 <!-- - 🔭 A procura de um trampo -->
-- 🌱 Estudando GCP, MongoDB, Spark, Airflow, LLM's, IA, RAG, DeltaLake, Agentes de IA, Processamento Distribuido, Databricks
+- 🌱 Estudando GCP, MongoDB, Kafka, Kafka connect, ksqldb, Spark, Airflow, LLM's, IA, RAG, DeltaLake, Agentes de IA, Processamento Distribuido, Databricks
 - 📫 Contate-me no email: matheusrodriguesh1@gmail.com
 
 
